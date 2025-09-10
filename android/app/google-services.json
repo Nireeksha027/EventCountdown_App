@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "791011931853",
+    "project_id": "eventcountdown-158e3",
+    "storage_bucket": "eventcountdown-158e3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791011931853:android:04fb2b798da45c4128db84",
+        "android_client_info": {
+          "package_name": "com.example.event_countdown_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEvyekjFgvf52rhOhXKp5UAg22pbf31kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:791011931853:android:7d296e05d3fd4a2728db84",
+        "android_client_info": {
+          "package_name": "com.example.eventcountdown"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEvyekjFgvf52rhOhXKp5UAg22pbf31kw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
